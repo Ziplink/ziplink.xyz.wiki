@@ -7,18 +7,18 @@
 ## node_module Specifics
 
 NPM currently automatically downloads all required modules from github (see the package.json file in ziplink.xyz), however it does not set these modules up as repositories, therefore if you are going to be modifying a module, you should run:
-'    npm install'
+`    npm install`
 as usual to get the whole app, delete the module you want to work on from node_modules, and then clone the repository for that module. You can then work on that repository as usual.
 
 The whole process should look like:
-'    git clone https://github.com/Ziplink/ziplink.xyz.git
+`    git clone https://github.com/Ziplink/ziplink.xyz.git
     cd ziplink.xyz
     npm install
     cd node_modules
     rm -rf ./[module-name]
     git clone http://github.com/Ziplink/[module-name].git
     cd [module-name]
-    npm install'
+    npm install`
 
 ## Style
 
