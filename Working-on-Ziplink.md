@@ -17,18 +17,13 @@ The whole process should look like:
 `    git clone https://github.com/Ziplink/ziplink.xyz.git
 
     cd ziplink.xyz
-
     npm install
-
     cd node_modules
-
     rm -rf ./[module-name]
-
     git clone http://github.com/Ziplink/[module-name].git
-
     cd [module-name]
-
-    npm install`
+    npm install
+`
 
 
 ## Style
