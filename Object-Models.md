@@ -1,7 +1,7 @@
 # Object Models
 
 
-## Ziplink
+## Ziplink Model v0.1
 
 
 This model describes the format of Ziplink objects as used at all points outside of the storage module (the storage module may handle Ziplink data in any manner, as long as it returns Ziplinks in the below format).
