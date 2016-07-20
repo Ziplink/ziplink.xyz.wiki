@@ -1,0 +1,23 @@
+# APIs for Ziplink Modules
+
+## Ziplink Storage Module
+
+### Static: createZiplink(ziplinkData, callback)
+
+Creates and saves a new ziplink, and passes the created ziplink back in a callback if required
+
+ziplinkData{
+  ziplinkName: String,
+  sublinks: [{
+    url: String //full url as a string
+  }]
+}
+
+
+callback(err, ziplink)
+err - undefined if ziplink was created successfully
+ziplink - a ziplink object with the properties defined by the Ziplink Model document
+
+### findByID(ID) //returns the ziplink with the ID provided
+
+ID: String //the external ID of the ziplink (the part that appears in the URL)
