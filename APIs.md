@@ -2,7 +2,7 @@
 
 
 
-## Ziplink Storage Module
+## Ziplink Storage Module API v0.1
 
 
 ### Static: createZiplink(ziplinkData, callback)
