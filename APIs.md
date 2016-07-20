@@ -9,10 +9,10 @@
 
 Creates and saves a new ziplink, and passes the created ziplink back in a callback if required
 
-* ziplinkData:
+ziplinkData
 
 
-    {
+    ziplinkData{
       ziplinkName: String,
       sublinks: [{
         url: String //full url as a string
