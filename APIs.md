@@ -27,6 +27,7 @@ callback(err, ziplink)
 * ziplink - a ziplink object with the properties defined by the [Ziplink Model document](https://github.com/Ziplink/ziplink.xyz/wiki/Object-Models#ziplink)
 
 
+
 ### findByID(ID) //returns the ziplink with the ID provided
 
 ID: String //the external ID of the ziplink (the part that appears in the URL)
