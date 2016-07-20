@@ -9,17 +9,17 @@
 
 Creates and saves a new ziplink, and passes the created ziplink back in a callback if required
 
-ziplinkData{
-  ziplinkName: String,
-  sublinks: [{
-    url: String //full url as a string
-  }]
-}
+    ziplinkData{
+      ziplinkName: String,
+      sublinks: [{
+        url: String //full url as a string
+      }]
+    }
 
 
-callback(err, ziplink)
+* callback(err, ziplink)
 
-err - undefined if ziplink was created successfully
+* err - undefined if ziplink was created successfully
 
 ziplink - a ziplink object with the properties defined by the [Ziplink Model document](https://github.com/Ziplink/ziplink.xyz/wiki/Object-Models#ziplink)
 
