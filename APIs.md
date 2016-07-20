@@ -1,6 +1,9 @@
 # APIs for Ziplink Modules
 
+
+
 ## Ziplink Storage Module
+
 
 ### Static: createZiplink(ziplinkData, callback)
 
@@ -15,8 +18,11 @@ ziplinkData{
 
 
 callback(err, ziplink)
+
 err - undefined if ziplink was created successfully
+
 ziplink - a ziplink object with the properties defined by the [Ziplink Model document](https://github.com/Ziplink/ziplink.xyz/wiki/Object-Models#ziplink)
+
 
 ### findByID(ID) //returns the ziplink with the ID provided
 
