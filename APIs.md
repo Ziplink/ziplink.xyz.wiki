@@ -16,7 +16,7 @@ ziplinkData{
 
 callback(err, ziplink)
 err - undefined if ziplink was created successfully
-ziplink - a ziplink object with the properties defined by the Ziplink Model document
+ziplink - a ziplink object with the properties defined by the [Ziplink Model document](https://github.com/Ziplink/ziplink.xyz/wiki/Object-Models#ziplink)
 
 ### findByID(ID) //returns the ziplink with the ID provided
 
