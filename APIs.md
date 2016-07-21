@@ -34,6 +34,10 @@ ID: String //the external ID of the ziplink (the part that appears in the URL)
 
 
 
+***
+
+
+
 ## NEXT: Ziplink Storage Module API v0.2
 
 ### Static: getAll() 
