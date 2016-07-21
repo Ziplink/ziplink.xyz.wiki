@@ -1,4 +1,4 @@
-# NEXT: Ziplink Storage Module API v0.2
+# UPCOMING: Ziplink Storage Module API v0.2
 
 ### Static: getAll() 
 
@@ -8,7 +8,7 @@ Returns all Ziplinks in an array of objects defined by the [Ziplink Model docume
 ***
 
 
-# CURRENT: Ziplink Storage Module API v0.1
+# FINAL: Ziplink Storage Module API v0.1
 
 
 ### Static: createZiplink(ziplinkData, callback)
