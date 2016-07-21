@@ -20,7 +20,7 @@ callback(err, ziplink)
 
 * err - undefined if ziplink was created successfully
 
-* ziplink - a ziplink object with the properties defined by the [Ziplink Model document](https://github.com/Ziplink/ziplink.xyz/wiki/Object-Models#ziplink)
+* ziplink - a ziplink object with the properties defined by the [Ziplink Object Model v0.1](https://github.com/Ziplink/ziplink.xyz/wiki/Ziplink-Object-Model-v0.1)
 
 
 
