@@ -2,7 +2,7 @@
 
 ## Requirements
 
-* Node.js (4.4.5)
+* Node.js (^4.4.5)
 * NPM (^2.15.5)
 * MongoDB (*)
 
