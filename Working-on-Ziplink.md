@@ -1,6 +1,4 @@
-# A Guide To Working On Ziplink And Its Modules
-
-## Basics
+# Basics
 
 #### Use of Branches
 
@@ -14,7 +12,7 @@ Each node module should be written to conform to an API standard laid out in thi
 
 Each node module should be backwards compatible, no changes to node module specifications should break compatibility with older versions of Ziplink core. i.e. if a new specification is developed for the storage module which adds functionality to be used in a later version of Ziplink core, the original functionality should be preserved. No existing functionality should be removed or modified in such a way that it will cause older core code to be non-functional.
 
-## node_module Specifics
+# node_module Specifics
 
 NPM currently automatically downloads all required modules from github (see the package.json file in ziplink.xyz), however it does not set these modules up as repositories, therefore if you are going to be modifying a module, you should run `npm install` as usual to get the whole app, delete the module you want to work on from node_modules, and then clone the repository for that module. You can then work on that repository as usual.
 
@@ -30,6 +28,6 @@ The whole process should look like:
     npm install
 
 
-## Style
+# Style
 
 * Double space indentation, doesn't matter hugely which we do as long as we stick to one and not a mixture of spaces and tabs
