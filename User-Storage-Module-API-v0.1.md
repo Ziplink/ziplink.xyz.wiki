@@ -1,8 +1,8 @@
 **Not yet finalised, this document may be updated**
 
-###Static: Users.findByAuthProviderID(ID, callback)
+###Static: Users.findByAuthentication(authentication, callback)
 
-* ID - Contains the user ID as provided by the passportjs provider. In v0.1 of User Storage Module we will only support Google login. ID should be in the form `{googleID: _someID_}`, module should check to see which form of ID is provided and search appropriately
+* authentication - Contains the authentication provider and user ID as provided by the passportjs provider. In v0.1 of User Storage Module we will only support Google login. authentication should be in the form `{provider: _someProvider, ID: _someID_}`, module should check to see which form of ID is provided and search appropriately
 
 * callback(err, user) - Callback function giving either an error or a User object
 
